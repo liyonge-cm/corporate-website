@@ -25,6 +25,7 @@ A clean, modern, and fully responsive corporate website template built with Reac
 - **Tailwind CSS**
 
 ## Project Structure
+```sh
 corporate-website/
 ├── public/        # Static assets
 ├── src/
@@ -35,6 +36,7 @@ corporate-website/
 │   └── main.jsx     # Entry point
 ├── LICENSE
 └── README.md
+```
 
 ## Quick Start
 
